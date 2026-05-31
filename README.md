@@ -65,4 +65,3 @@ Bu repo yalnızca proje tanıtımı ve case study amacıyla hazırlanmıştır. 
 
 Detaylı bilgi için: yigitcanural@gmail.com
 
-Tıklanabilir `[assets/demo.mp4](assets/demo.mp4)` linki ise her durumda çalışır (indir/oynat).
